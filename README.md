@@ -1,6 +1,6 @@
 # Thara Sivanandam Portfolio
 
-Recruiter-facing React portfolio for Thara Sivanandam, an M.S. Cybersecurity graduate and Cloud/DevSecOps engineer.
+Recruiter-facing React portfolio for Thara Sivanandam, an M.S. Cybersecurity graduate and Cloud/Cyber Security engineer.
 
 Live site: [https://tharasivanandam.github.io/tharasivanandam/](https://tharasivanandam.github.io/tharasivanandam/)
 

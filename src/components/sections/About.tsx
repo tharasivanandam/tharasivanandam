@@ -43,7 +43,7 @@ const About = () => {
             <div className="absolute inset-12 rounded-full border border-teal/30" />
             <img
               src={personalInfo.profileIllustration}
-              alt="Abstract cybersecurity and cloud engineering avatar for Thara Sivanandam"
+              alt="Abstract cybersecurity and Cloud Securitying avatar for Thara Sivanandam"
               width="410"
               height="410"
               className="absolute inset-12 h-[calc(100%-6rem)] w-[calc(100%-6rem)] rounded-full object-cover shadow-card"

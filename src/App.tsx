@@ -35,20 +35,20 @@ function App() {
   return (
     <>
       <Helmet>
-        <title>Thara Sivanandam | Cloud Engineer and DevSecOps Portfolio</title>
+        <title>Thara Sivanandam | Cloud Security and Cyber Security Portfolio</title>
         <meta
           name="description"
-          content="M.S. Cybersecurity graduate, GPA 3.89, Drexel University. Cloud engineer with 10+ AWS deployments, Python automation, and DevSecOps experience. Authorized to work in the United States under F-1 OPT through December 2026."
+          content="M.S. Cybersecurity graduate, GPA 3.86, Drexel University. Cloud Security with 10+ AWS deployments, Python automation, and Cyber Security experience. Authorized to work in the United States under F-1 OPT through December 2026."
         />
-        <meta property="og:title" content="Thara Sivanandam | Cloud Engineer Portfolio" />
+        <meta property="og:title" content="Thara Sivanandam | Cloud Security Portfolio" />
         <meta
           property="og:description"
-          content="Recruiter-focused portfolio showcasing AWS cloud infrastructure, Python automation, and DevSecOps skills."
+          content="Recruiter-focused portfolio showcasing AWS cloud infrastructure, Python automation, and Cyber Security skills."
         />
         <meta property="og:url" content="https://tharasivanandam.github.io/tharasivanandam/" />
         <meta
           name="keywords"
-          content="Cloud Engineer, DevSecOps, AWS, Python, Cybersecurity, Philadelphia, Westborough, OPT, F-1 OPT, Infrastructure as Code, Terraform"
+          content="Cloud Security, Cyber Security, AWS, Python, Cybersecurity, Philadelphia, Westborough, OPT, F-1 OPT, Infrastructure as Code, Terraform"
         />
       </Helmet>
       <ScrollProgress />

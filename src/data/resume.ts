@@ -53,15 +53,15 @@ export const navLinks = [
 
 export const personalInfo = {
   name: 'Thara Sivanandam',
-  subtitle: 'M.S. Cybersecurity | Drexel University | GPA 3.89 / 4.0',
-  roles: ['Cloud Engineer', 'DevSecOps Engineer', 'Python Developer', 'Cloud Security Analyst'],
+  subtitle: 'M.S. Cybersecurity | Drexel University | GPA 3.86 / 4.0',
+  roles: ['Cloud Security', 'Cyber Security Engineer', 'Python Developer', 'Cloud Security Analyst'],
   tagline:
     'I deploy, configure, and secure AWS infrastructure - not just study it. 10+ end-to-end AWS environments. 3 automated pipelines. 1 team-wide library adoption. Authorized to work full-time in the U.S. under F-1 OPT.',
   resumeUrl: withBase('Thara_Sivanandam_Resume.pdf'),
   profileIllustration: withBase('assets/thara-cloud-security.webp'),
   stats: [
     { value: '10+', numericValue: 10, suffix: '+', label: 'AWS Labs', sublabel: 'Deployed' },
-    { value: '3.89', numericValue: 3.89, decimals: 2, label: 'GPA/4.0', sublabel: 'Drexel' },
+    { value: '3.86', numericValue: 3.86, decimals: 2, label: 'GPA/4.0', sublabel: 'Drexel' },
     { value: '3', numericValue: 3, label: 'Pipelines', sublabel: 'Automated' },
     // { value: 'Dec', label: '2026', sublabel: 'OPT Valid' },
   ] satisfies Stat[],
@@ -80,17 +80,17 @@ export const personalInfo = {
 export const about = {
   headline: "I don't just configure cloud. I understand why.",
   paragraphs: [
-    'As an M.S. Cybersecurity graduate from Drexel University (GPA 3.89), I bring a rare combination: the security mindset of a forensics researcher and the deployment fluency of a cloud engineer. I have independently provisioned 10+ complete AWS environments from scratch - not in a guided tutorial, but in timed lab sessions where every misconfigured IAM role or VPC routing error was mine to debug and fix.',
+    'As an M.S. Cybersecurity graduate from Drexel University (GPA 3.86), I bring a rare combination: the security mindset of a forensics researcher and the deployment fluency of a Cloud Security. I have independently provisioned 10+ complete AWS environments from scratch - not in a guided tutorial, but in timed lab sessions where every misconfigured IAM role or VPC routing error was mine to debug and fix.',
     'During my internship at Global Techno Solutions, I worked on a remote engineering team of 8 as an individual contributor. I did not just write scripts - I identified three pipelines consuming significant engineer time, automated all three, and built a logging library that the team adopted into their shared codebase. That is the kind of contribution I aim to make on day one.',
-    'I am currently in Westborough, MA, authorized to work full-time in the United States under F-1 OPT. I am actively seeking cloud engineering, DevSecOps, infrastructure operations, or cloud security roles.',
+    'I am currently in Westborough, MA, authorized to work full-time in the United States under F-1 OPT. I am actively seeking Cloud Securitying, Cyber Security, infrastructure operations, or cloud security roles.',
   ],
   quickFacts: [
     { label: 'Location', value: 'Westborough, MA' },
     { label: 'Status', value: 'F-1 OPT - Available Now' },
-    { label: 'Focus', value: 'Cloud Engineering and DevSecOps' },
+    { label: 'Focus', value: 'Cloud Securitying and Cyber Security' },
     { label: 'Goal', value: 'Full-time role before Dec 2026' },
   ],
-  orbitBadges: ['AWS', 'Python', 'IAM', 'CI/CD', 'Forensics', 'DevSecOps'],
+  orbitBadges: ['AWS', 'Python', 'IAM', 'CI/CD', 'Forensics', 'Cyber Security'],
 };
 
 export const skills = {
@@ -99,7 +99,7 @@ export const skills = {
     { label: 'Python and Automation', value: 84, color: 'slate' },
     { label: 'Security Engineering', value: 78, color: 'teal' },
     { label: 'Infrastructure as Code', value: 72, color: 'slate' },
-    { label: 'DevSecOps / CI/CD', value: 70, color: 'navy' },
+    { label: 'Cyber Security / CI/CD', value: 70, color: 'navy' },
     { label: 'Network Security / Forensics', value: 74, color: 'teal' },
   ] satisfies SkillBar[],
   radar: [
@@ -114,7 +114,7 @@ export const skills = {
     Cloud: ['AWS', 'EC2', 'S3', 'IAM', 'VPC', 'Lambda', 'CloudWatch', 'Cognito', 'API Gateway', 'DynamoDB', 'Terraform', 'CloudFormation'],
     Dev: ['Python', 'Bash', 'Java', 'Flask', 'FastAPI', 'REST APIs'],
     Security: ['Wireshark', 'Burp Suite', 'Qualys', 'Scapy', 'IAM Least-Privilege', 'SIEM', 'Incident Response'],
-    DevOps: ['GitHub Actions', 'CI/CD', 'Linux', 'Docker', 'IaC', 'DevSecOps'],
+    DevOps: ['GitHub Actions', 'CI/CD', 'Linux', 'Docker', 'IaC', 'Cyber Security'],
   },
 };
 
@@ -205,7 +205,7 @@ export const education = [
     degree: 'Master of Science in Cybersecurity',
     school: 'Drexel University',
     location: 'Philadelphia, PA',
-    gpa: '3.89 / 4.0',
+    gpa: '3.86 / 4.0',
     dates: 'Mar 2025 - Sep 2026 (Expected)',
     courses: ['Cloud Security', 'Network Security', 'Infrastructure Management', 'Cryptography', 'Digital Forensics', 'Cyber Law and Policy'],
   },
@@ -241,10 +241,10 @@ export const certifications = [
 export const contact = {
   headline: "Let's Talk",
   subheadline:
-    'I am actively seeking full-time roles in cloud engineering, DevSecOps, infrastructure operations, and cloud security in the United States. I am available to start immediately and authorized under F-1 OPT. If my background aligns with what your team needs, I would love to connect.',
+    'I am actively seeking full-time roles in Cloud Securitying, Cyber Security, infrastructure operations, and cloud security in the United States. I am available to start immediately and authorized under F-1 OPT. If my background aligns with what your team needs, I would love to connect.',
   subjects: [
-    'Job Opportunity - Cloud Engineering',
-    'Job Opportunity - DevSecOps',
+    'Job Opportunity - Cloud Securitying',
+    'Job Opportunity - Cyber Security',
     'Job Opportunity - Infrastructure Operations',
     'Job Opportunity - Cloud Security',
     'Job Opportunity - IT Operations',
