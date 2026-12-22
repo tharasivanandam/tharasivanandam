@@ -74,7 +74,7 @@ const Hero = () => {
             <div className="absolute inset-0 rounded-full bg-white/50 blur-3xl" />
             <img
               src={personalInfo.profileIllustration}
-              alt="Abstract cloud security engineer illustration"
+              alt="Abstract cloud Security illustration"
               width="430"
               height="430"
               className="relative z-10 h-full w-full rounded-full object-cover shadow-soft"

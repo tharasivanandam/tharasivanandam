@@ -54,7 +54,7 @@ export const navLinks = [
 export const personalInfo = {
   name: 'Thara Sivanandam',
   subtitle: 'M.S. Cybersecurity | Drexel University | GPA 3.86 / 4.0',
-  roles: ['Cloud Security', 'Cyber Security Engineer', 'Python Developer', 'Cloud Security Analyst'],
+  roles: ['Cloud Security', 'Cyber Security', 'Python Developer', 'Cloud Security Analyst'],
   tagline:
     'I deploy, configure, and secure AWS infrastructure - not just study it. 10+ end-to-end AWS environments. 3 automated pipelines. 1 team-wide library adoption. Authorized to work full-time in the U.S. under F-1 OPT.',
   resumeUrl: withBase('Thara_Sivanandam_Resume.pdf'),
@@ -120,7 +120,7 @@ export const skills = {
 
 export const experience: ExperienceEntry[] = [
   {
-    date: 'Jan 2026 - Apr 2026',
+    date: 'Oct 2026 - Present',
     title: 'AWS Academy Cloud Foundations',
     org: 'Drexel University',
     location: 'Philadelphia, PA',
