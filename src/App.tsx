@@ -48,7 +48,7 @@ function App() {
         <meta property="og:url" content="https://tharasivanandam.github.io/tharasivanandam/" />
         <meta
           name="keywords"
-          content="Cloud Engineer, DevSecOps, AWS, Python, Cybersecurity, Philadelphia, OPT, F-1 OPT, Infrastructure as Code, Terraform"
+          content="Cloud Engineer, DevSecOps, AWS, Python, Cybersecurity, Philadelphia, Westborough, OPT, F-1 OPT, Infrastructure as Code, Terraform"
         />
       </Helmet>
       <ScrollProgress />

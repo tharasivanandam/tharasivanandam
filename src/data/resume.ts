@@ -73,7 +73,7 @@ export const personalInfo = {
     email: 'thara0523@gmail.com',
     linkedin: 'https://linkedin.com/in/thara-sivanandam',
     github: 'https://github.com/tharasivanandam',
-    location: 'Philadelphia, PA',
+    location: 'Westborough, MA',
   },
 };
 
@@ -82,10 +82,10 @@ export const about = {
   paragraphs: [
     'As an M.S. Cybersecurity graduate from Drexel University (GPA 3.89), I bring a rare combination: the security mindset of a forensics researcher and the deployment fluency of a cloud engineer. I have independently provisioned 10+ complete AWS environments from scratch - not in a guided tutorial, but in timed lab sessions where every misconfigured IAM role or VPC routing error was mine to debug and fix.',
     'During my internship at Global Techno Solutions, I worked on a remote engineering team of 8 as an individual contributor. I did not just write scripts - I identified three pipelines consuming significant engineer time, automated all three, and built a logging library that the team adopted into their shared codebase. That is the kind of contribution I aim to make on day one.',
-    'I am currently in Philadelphia, PA, authorized to work full-time in the United States under F-1 OPT. I am actively seeking cloud engineering, DevSecOps, infrastructure operations, or cloud security roles.',
+    'I am currently in Westborough, MA, authorized to work full-time in the United States under F-1 OPT. I am actively seeking cloud engineering, DevSecOps, infrastructure operations, or cloud security roles.',
   ],
   quickFacts: [
-    { label: 'Location', value: 'Philadelphia, PA' },
+    { label: 'Location', value: 'Westborough, MA' },
     { label: 'Status', value: 'F-1 OPT - Available Now' },
     { label: 'Focus', value: 'Cloud Engineering and DevSecOps' },
     { label: 'Goal', value: 'Full-time role before Dec 2026' },
