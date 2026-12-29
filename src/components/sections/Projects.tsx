@@ -128,11 +128,10 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
 
             <div className="mt-8 grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
               <div>
-                <h4 className="text-lg font-bold text-navy">CAR Details</h4>
+                <h4 className="text-lg font-bold text-navy">Project Details</h4>
                 <div className="mt-4 space-y-4">
-                  {project.bullets.map((bullet, index) => (
+                  {project.bullets.map((bullet) => (
                     <div key={bullet} className="rounded border border-border bg-light p-4">
-                      <div className="text-xs font-bold uppercase text-teal">CAR {index + 1}</div>
                       <p className="mt-2 text-sm leading-7 text-mid">{bullet}</p>
                     </div>
                   ))}
@@ -141,7 +140,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
 
               <div className="space-y-6">
                 <div>
-                  <h4 className="text-lg font-bold text-navy">Architecture</h4>
+                  <h4 className="text-lg font-bold text-navy">Project Workflow</h4>
                   <div className="mt-4 rounded bg-light p-4 font-mono text-sm text-navy">
                     <div className="flex flex-wrap items-center gap-2">
                       {project.architecture.map((node, index) => {
@@ -164,7 +163,7 @@ const ProjectModal = ({ project, onClose }: ProjectModalProps) => {
                 </div>
 
                 <div>
-                  <h4 className="text-lg font-bold text-navy">Tech Stack</h4>
+                  <h4 className="text-lg font-bold text-navy">Tools & Frameworks</h4>
                   <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3">
                     {project.tech.map((tech) => {
                       const Icon = techIconFor(tech);
@@ -192,7 +191,7 @@ const Projects = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="projects" title="Projects" eyebrow="Proof of build capacity" background="light">
+    <SectionWrapper id="projects" title="Projects" eyebrow="Academic and personal projects" background="light">
       <motion.div variants={variants} className="grid gap-6 lg:grid-cols-2">
         {projects.map((project) => (
           <ProjectCard key={project.title} project={project} onViewDetails={setSelectedProject} />

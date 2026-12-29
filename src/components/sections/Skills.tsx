@@ -1,45 +1,36 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import { FaCloud, FaCode, FaShieldAlt, FaTools } from 'react-icons/fa';
-import {
-  PolarAngleAxis,
-  PolarGrid,
-  PolarRadiusAxis,
-  Radar,
-  RadarChart,
-  ResponsiveContainer,
-  Tooltip,
-} from 'recharts';
+import { FaCloud, FaCode, FaShieldAlt, FaTools, FaClipboardCheck } from 'react-icons/fa';
 import { skills } from '../../data/resume';
-import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { childVariants, noMotionVariants } from '../../utils/animations';
 import SectionWrapper from '../layout/SectionWrapper';
 import Badge from '../ui/Badge';
-import SkillBar from '../ui/SkillBar';
 
 const categoryIcons = {
-  Cloud: FaCloud,
-  Dev: FaCode,
-  Security: FaShieldAlt,
-  DevOps: FaTools,
+  'Cloud & Infrastructure': FaCloud,
+  'Programming & Automation': FaCode,
+  'Network Security': FaShieldAlt,
+  'Security Tools & Forensics': FaTools,
+  'Risk & Compliance': FaClipboardCheck,
 };
 
 const Skills = () => {
-  const { ref, inView } = useScrollReveal();
   const reduceMotion = useReducedMotion();
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
     <SectionWrapper id="skills" title="Skills" eyebrow="Technical toolkit" background="light">
-      <div className="grid gap-6 lg:grid-cols-[1fr_1.08fr_0.92fr]" ref={ref}>
+      <div className="grid gap-6 lg:grid-cols-[1fr_1.08fr_0.92fr]">
         <motion.div variants={variants} className="rounded bg-white p-6 shadow-card">
-          <h3 className="mb-6 text-lg font-bold text-navy">Proficiency</h3>
-          <div className="space-y-5">
-            {skills.bars.map((skill) => (
-              <SkillBar key={skill.label} skill={skill} inView={inView} />
+          <h3 className="mb-6 text-lg font-bold text-navy">Areas of Experience</h3>
+          <div className="space-y-4">
+            {skills.focus.map((item) => (
+              <div key={item.label} className="border-l-2 border-teal bg-light p-3">
+                <h4 className="text-sm font-bold text-navy">{item.label}</h4>
+                <p className="mt-2 text-sm leading-6 text-mid">{item.description}</p>
+              </div>
             ))}
           </div>
         </motion.div>
-
         <motion.div variants={variants} className="rounded bg-white p-6 shadow-card">
           <h3 className="mb-6 text-lg font-bold text-navy">Tools and Platforms</h3>
           <div className="space-y-5">
@@ -53,9 +44,7 @@ const Skills = () => {
                   </div>
                   <div className="flex flex-wrap gap-2">
                     {items.map((item) => (
-                      <Badge key={item} className="transition-shadow hover:shadow-card">
-                        {item}
-                      </Badge>
+                      <Badge key={item} className="transition-shadow hover:shadow-card">{item}</Badge>
                     ))}
                   </div>
                 </div>
@@ -63,19 +52,15 @@ const Skills = () => {
             })}
           </div>
         </motion.div>
-
         <motion.div variants={variants} className="rounded bg-white p-6 shadow-card">
-          <h3 className="mb-6 text-lg font-bold text-navy">Core Competencies</h3>
-          <div className="h-[330px]" aria-label="Radar chart of core competency scores">
-            <ResponsiveContainer width="100%" height="100%">
-              <RadarChart data={skills.radar} outerRadius="58%" margin={{ top: 18, right: 40, bottom: 18, left: 40 }}>
-                <PolarGrid stroke="#E2E8F0" />
-                <PolarAngleAxis dataKey="subject" tick={{ fill: '#4A4A4A', fontSize: 10 }} />
-                <PolarRadiusAxis domain={[0, 10]} tick={false} axisLine={false} />
-                <Radar name="Score" dataKey="score" stroke="#1A6B5A" fill="#1A6B5A" fillOpacity={0.28} />
-                <Tooltip />
-              </RadarChart>
-            </ResponsiveContainer>
+          <h3 className="mb-6 text-lg font-bold text-navy">Applied Competencies</h3>
+          <div className="space-y-4">
+            {skills.evidence.map((item) => (
+              <div key={item.label} className="rounded border border-border bg-light p-4">
+                <h4 className="text-sm font-bold text-navy">{item.label}</h4>
+                <p className="mt-2 text-sm leading-6 text-mid">{item.detail}</p>
+              </div>
+            ))}
           </div>
         </motion.div>
       </div>

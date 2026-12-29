@@ -17,7 +17,7 @@ const About = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="about" title="About" eyebrow="Candidate signal">
+    <SectionWrapper id="about" title="About" eyebrow="Professional background">
       <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr]">
         <motion.div variants={variants}>
           <h3 className="text-2xl font-bold text-navy sm:text-3xl">{about.headline}</h3>
@@ -43,7 +43,7 @@ const About = () => {
             <div className="absolute inset-12 rounded-full border border-teal/30" />
             <img
               src={personalInfo.profileIllustration}
-              alt="Abstract cybersecurity and Cloud Securitying avatar for Thara Sivanandam"
+              alt="Abstract cloud and cybersecurity illustration"
               width="410"
               height="410"
               className="absolute inset-12 h-[calc(100%-6rem)] w-[calc(100%-6rem)] rounded-full object-cover shadow-card"

@@ -9,7 +9,7 @@ const Experience = () => {
   const reduceMotion = useReducedMotion();
 
   return (
-    <SectionWrapper id="experience" title="Experience" eyebrow="Applied work">
+    <SectionWrapper id="experience" title="Experience" eyebrow="Professional and academic experience">
       <VerticalTimeline lineColor="#1B3A6B" animate={!reduceMotion}>
         {experience.map((entry) => (
           <TimelineItem key={`${entry.title}-${entry.date}`} entry={entry} />

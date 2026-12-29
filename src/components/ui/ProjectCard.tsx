@@ -10,8 +10,6 @@ type ProjectCardProps = {
   onViewDetails: (project: Project) => void;
 };
 
-const bulletLabels = ['Architecture', 'Security', 'Outcome'];
-
 const ProjectCard = ({ project, onViewDetails }: ProjectCardProps) => {
   const reduceMotion = useReducedMotion();
 
@@ -34,7 +32,7 @@ const ProjectCard = ({ project, onViewDetails }: ProjectCardProps) => {
         <div className="flex flex-1 flex-col p-6">
           <h3 className="text-2xl font-bold text-navy">{project.title}</h3>
           <p className="mt-1 text-sm font-semibold text-slate">{project.subtitle}</p>
-          <p className="mt-3 text-sm italic text-teal">{project.role}</p>
+          <p className="mt-3 text-sm italic text-teal">{project.role} | {project.dates}</p>
           <p className="mt-4 leading-7 text-mid">{project.summary}</p>
           <div className="mt-5 flex flex-wrap gap-2">
             {project.tech.slice(0, 7).map((tech) => (
@@ -42,9 +40,8 @@ const ProjectCard = ({ project, onViewDetails }: ProjectCardProps) => {
             ))}
           </div>
           <div className="mt-5 space-y-3">
-            {project.bullets.map((bullet, index) => (
+            {project.bullets.map((bullet) => (
               <div key={bullet} className="rounded bg-light p-3">
-                <div className="mb-1 text-xs font-bold uppercase text-teal">{bulletLabels[index] ?? 'Detail'}</div>
                 <p className="line-clamp-2 text-sm leading-6 text-mid">{bullet}</p>
               </div>
             ))}
