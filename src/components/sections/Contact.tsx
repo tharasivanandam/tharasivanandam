@@ -44,6 +44,11 @@ const Contact = () => {
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (!contact.web3forms.accessKey) {
+      const body = [form.message.trim(), '', form.name.trim(), form.email.trim()].join('\n');
+      window.location.href = `mailto:${personalInfo.links.email}?subject=${encodeURIComponent(form.subject)}&body=${encodeURIComponent(body)}`;
+      return;
+    }
     setLoading(true);
     setToast(null);
 
@@ -174,8 +179,11 @@ const Contact = () => {
             className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded bg-navy px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-teal disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
           >
             {loading ? <FaSpinner className="animate-spin" aria-hidden="true" /> : <FaPaperPlane aria-hidden="true" />}
-            {loading ? 'Sending' : 'Send Message'}
+            {loading ? 'Sending' : contact.web3forms.accessKey ? 'Send Message' : 'Open Email Draft'}
           </button>
+          {!contact.web3forms.accessKey && (
+            <p className="mt-3 text-sm text-mid">Review and send the draft in your email app. If it doesn’t open, email {personalInfo.links.email} directly.</p>
+          )}
           {toast ? (
             <div
               className={`mt-4 flex items-start gap-3 rounded p-4 text-sm font-semibold ${

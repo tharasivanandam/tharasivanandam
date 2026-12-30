@@ -55,12 +55,11 @@ export const personalInfo = {
   "name": "Thara Sivanandam",
   "subtitle": "M.S. Cybersecurity | Drexel University | GPA 3.86 / 4.0",
   "roles": [
-    "Cloud Security",
     "Cybersecurity",
-    "Risk & Compliance",
-    "Python Automation"
+    "Cloud Security",
+    "AI Security"
   ],
-  "tagline": "Recent cybersecurity master’s graduate with hands-on academic experience in AWS, network security, risk assessment and Python automation. F-1 OPT approved; eligible to apply for STEM OPT.",
+  "tagline": "I’m a recent Drexel graduate looking for my first full-time engineering role. I’m interested in cybersecurity, cloud security and AI security.",
   "resumeUrl": withBase('Thara_Sivanandam_Resume.pdf'),
   "profileIllustration": withBase('assets/thara-cloud-security.webp'),
   "stats": [
@@ -103,11 +102,11 @@ export const personalInfo = {
 };
 
 export const about = {
-  "headline": "Connecting cloud security, risk and practical technology.",
+  "headline": "From network traffic to AI applications",
   "paragraphs": [
-    "I completed my Master of Science in Cybersecurity at Drexel University in September 2026 with a 3.86 GPA. My graduate coursework combined AWS and cloud security, network traffic analysis, vulnerability assessment, information assurance and security governance.",
-    "As Technical Assessment Lead on an academic multi-cloud security assessment, I evaluated six AWS and Azure security controls against ISO/IEC 27001:2022 Annex A using NIST SP 800-53A. I also built a cybersecurity Q&A assistant with n8n and OpenAI and developed Python data-processing and automation skills during my internship.",
-    "I am based in Westborough, Massachusetts, and am open to relocation as well as on-site, hybrid and remote opportunities in cybersecurity, cloud, infrastructure, risk and compliance, and technology operations. My F-1 OPT is approved, and I am eligible to apply for STEM OPT."
+    "I earned my master’s in cybersecurity at Drexel University. In the lab, I used Wireshark to investigate suspicious traffic and practiced managing access to AWS resources.",
+    "I also built a cybersecurity Q&A assistant with n8n and OpenAI. That project sparked my interest in how AI applications handle sensitive data and who can access it.",
+    "During my Python internship, I wrote scripts to process data and files and helped improve existing internal tools."
   ],
   "quickFacts": [
     {
@@ -119,8 +118,8 @@ export const about = {
       "value": "F-1 OPT approved; STEM OPT eligible to apply"
     },
     {
-      "label": "Focus",
-      "value": "Cloud security, cybersecurity & GRC"
+      "label": "Interests",
+      "value": "Cybersecurity, cloud security & AI security"
     },
     {
       "label": "Work preferences",
@@ -131,7 +130,7 @@ export const about = {
     "AWS",
     "Python",
     "IAM",
-    "Risk Assessment",
+    "Wireshark",
     "Forensics",
     "Automation"
   ]
@@ -211,7 +210,7 @@ export const skills = {
       "detail": "Developed a risk matrix and recommended hybrid-cloud and network virtualization controls."
     },
     {
-      "label": "Information assurance",
+      "label": "Cloud audit",
       "detail": "Assessed six security controls through document review and proposed a phased remediation roadmap."
     },
     {
@@ -228,13 +227,13 @@ export const skills = {
 export const experience: ExperienceEntry[] = [
   {
     "date": "Jan 2026 - Sep 2026",
-    "title": "Cloud Security, Risk & Compliance (Graduate Coursework & Academic Projects)",
+    "title": "Cloud Security Labs & Graduate Coursework",
     "org": "Drexel University",
     "location": "Philadelphia, PA",
     "badge": "Academic coursework and applied projects",
     "icon": "cloud",
     "bullets": [
-      "Worked hands-on with AWS, IAM, Linux, networking, Nessus and Rapid7, including AWS Academy coursework.",
+      "Practiced managing user access and permissions in AWS labs and worked with Linux, Nessus and Rapid7.",
       "Studied shared responsibility, SIEM, cloud logging, incident response, backups, failover and recovery time and recovery point objectives (RTO/RPO).",
       "Built a cloud migration risk matrix addressing Shadow IT and insecure APIs, and recommended hybrid-cloud and SDN/NFV security controls.",
       "Evaluated access, encryption and data classification policies using the AWS Well-Architected Framework, HIPAA considerations and PDCA."
@@ -269,8 +268,8 @@ export const experience: ExperienceEntry[] = [
 export const projects: Project[] = [
   {
     "title": "Quantum View Technologies",
-    "subtitle": "Integrated Security Assessment | INFO 712 – Information Assurance",
-    "category": "Cloud Risk & Compliance",
+    "subtitle": "Simulated AWS and Azure security audit",
+    "category": "Cloud Security",
     "status": "Completed",
     "role": "Technical Assessment Lead (Academic Team)",
     "dates": "Winter 2026 • Report March 17, 2026",
@@ -300,7 +299,7 @@ export const projects: Project[] = [
   },
   {
     "title": "AI Cybersecurity Q&A Assistant",
-    "subtitle": "MIS 641 – MIS Policy and Strategy",
+    "subtitle": "Question retrieval and automated tagging",
     "category": "AI & Workflow Automation",
     "status": "Completed",
     "role": "Developer (Academic Project)",
@@ -388,14 +387,7 @@ export const education = [
     "location": "Philadelphia, PA",
     "gpa": "3.86 / 4.0",
     "dates": "Mar 2025 - Sep 2026 (Completed)",
-    "courses": [
-      "Cloud Security and Virtual Environments (CT 605)",
-      "Information Assurance (INFO 712)",
-      "MIS Policy and Strategy (MIS 641)",
-      "Network Security",
-      "Digital Forensics",
-      "Design (INFO 508)"
-    ]
+    "highlights": ["Cybersecurity Q&A assistant", "AWS access management", "Network traffic analysis", "Simulated cloud audit"]
   },
   {
     "degree": "B.E. in Computer Science and Engineering",
@@ -403,13 +395,7 @@ export const education = [
     "location": "Tamil Nadu, India",
     "gpa": "3.43 / 4.0",
     "dates": "Oct 2020 - Jun 2024",
-    "courses": [
-      "Data Structures and Algorithms",
-      "Operating Systems",
-      "Computer Networks",
-      "Database Management",
-      "Software Engineering"
-    ]
+    "highlights": ["Sophia virtual assistant", "Python scripting", "File handling", "Task automation"]
   }
 ];
 
@@ -434,18 +420,18 @@ export const certifications = [
 
 export const contact = {
   "headline": "Let's Talk",
-  "subheadline": "I am seeking opportunities in cybersecurity, cloud security, infrastructure operations, GRC and technology roles. My F-1 OPT is approved and I am eligible to apply for STEM OPT; no H-1B sponsorship is required during authorized OPT and STEM OPT periods. I am open to relocation and on-site, hybrid or remote work.",
+  "subheadline": "I’m open to entry-level engineering opportunities in cybersecurity, cloud security and AI security. I’m based in Westborough, Massachusetts and open to relocation, on-site, hybrid or remote work. My F-1 OPT is approved and I’m eligible to apply for STEM OPT.",
   "subjects": [
     "Job Opportunity - Cloud Security",
     "Job Opportunity - Cybersecurity",
-    "Job Opportunity - Risk & Compliance",
+    "Job Opportunity - AI Security",
     "Job Opportunity - Infrastructure Operations",
     "Job Opportunity - IT Operations",
     "General Inquiry"
   ],
   web3forms: {
     endpoint: 'https://api.web3forms.com/submit',
-    accessKey: '263fa080-7ecd-45e0-9457-9b35afaa6916',
+    accessKey: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '',
   },
 };
 

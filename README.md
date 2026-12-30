@@ -2,7 +2,7 @@
 
 **M.S. Cybersecurity • Drexel University • GPA 3.86/4.0**
 
-Recent cybersecurity master’s graduate with hands-on academic experience in cloud security, network security, risk and compliance, and Python automation. I’m based in Westborough, Massachusetts and open to relocation and on-site, hybrid or remote opportunities.
+I’m looking for my first full-time engineering role in **cybersecurity, cloud security or AI security**. My projects include investigating network traffic, managing AWS access and building a cybersecurity Q&A assistant. I’m based in Westborough, Massachusetts and open to relocation.
 
 [**Portfolio**](https://tharasivanandam.github.io/tharasivanandam/) · [**Resume (PDF)**](https://tharasivanandam.github.io/tharasivanandam/Thara_Sivanandam_Resume.pdf) · [**LinkedIn**](https://linkedin.com/in/thara-sivanandam)
 
@@ -10,8 +10,8 @@ Recent cybersecurity master’s graduate with hands-on academic experience in cl
 
 | Project | Highlights |
 | --- | --- |
-| **Quantum View Technologies – Integrated Security Assessment (INFO 712)** | Technical Assessment Lead for a document-based academic assessment of AWS and Azure. Assessed six ISO/IEC 27001:2022 Annex A controls using NIST SP 800-53A, documented gaps, and proposed a remediation roadmap. Winter 2026. |
-| **AI Cybersecurity Q&A Assistant (MIS 641)** | Built an n8n and OpenAI-powered Q&A assistant with automated workflows, database-backed retrieval, AI-generated tags and trust indicators. Tested responses in July 2026. |
+| **AI Cybersecurity Q&A Assistant** | Built an assistant with n8n and OpenAI that retrieves stored answers and tags questions by topic. Tested it with questions about phishing, passwords and firewalls. |
+| **Quantum View Technologies – Simulated Cloud Audit** | Led a document review of six ISO 27001 controls across AWS and Azure. Identified gaps and proposed a remediation plan. |
 | **SafePlay** | Child safety platform MVP in development since April 2025, with planned age verification, behavior monitoring and parental dashboards. |
 | **Network Security & Digital Forensics Lab** | Analyzed packets with Wireshark and Scapy, simulated ARP poisoning and MITM in controlled labs, tested defenses and documented procedures. |
 
@@ -34,7 +34,7 @@ Recent cybersecurity master’s graduate with hands-on academic experience in cl
 <details>
 <summary>Portfolio repository setup and deployment</summary>
 
-This recruiter-facing portfolio uses React 18, Vite, TypeScript, Tailwind CSS v3, Framer Motion, tsParticles and Web3Forms.
+This recruiter-facing portfolio uses React 18, Vite, TypeScript, Tailwind CSS v3, Framer Motion, and tsParticles. The contact form opens an email draft unless VITE_WEB3FORMS_ACCESS_KEY is configured at build time.
 
 ### Local setup
 
