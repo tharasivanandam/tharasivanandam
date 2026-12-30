@@ -48,7 +48,7 @@ function App() {
         <meta property="og:url" content="https://tharasivanandam.github.io/tharasivanandam/" />
         <meta
           name="keywords"
-          content="Cybersecurity, Cloud Security, AI Security, AWS, Python, GRC, ISO 27001, NIST 800-53A, n8n, Westborough, F-1 OPT, Terraform"
+          content="Cybersecurity, Cloud Security, AI Security, AWS, Python, GRC, ISO 27001, NIST 800-53A, n8n, Westborough, Cloud Engineering, Terraform"
         />
       </Helmet>
       <ScrollProgress />

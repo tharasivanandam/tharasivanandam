@@ -56,10 +56,11 @@ export const personalInfo = {
   "subtitle": "M.S. Cybersecurity | Drexel University | GPA 3.86 / 4.0",
   "roles": [
     "Cybersecurity",
+    "Cloud Engineering",
     "Cloud Security",
     "AI Security"
   ],
-  "tagline": "I like digging into a packet capture to find out why a connection failed. I’m looking for my first full-time engineering role.",
+  "tagline": "I’m looking for my first full-time role in cybersecurity, cloud engineering, cloud security or AI security.",
   "resumeUrl": withBase('Thara_Sivanandam_Resume.pdf'),
   "profileIllustration": withBase('assets/thara-cloud-security.webp'),
   "stats": [
@@ -102,11 +103,14 @@ export const personalInfo = {
 };
 
 export const about = {
-  "headline": "What got me interested in AI security",
+  "headline": "How I got interested in security",
   "paragraphs": [
-    "In college, I built Sophia, a Python assistant that could open apps and keep track of reminders. A few years later at Drexel, I built another assistant, this time to answer cybersecurity questions.",
-    "I used n8n and OpenAI to look up saved answers and group questions by topic. Now I’m curious about how to make sure the assistant respects each person’s access permissions.",
-    "That’s one part of AI security I’d like to explore. I’m also interested in cloud security and the kind of hands-on cybersecurity work I did in my network labs."
+    "I recently completed my M.S. in Cybersecurity at Drexel University, building on my undergraduate background in Computer Science and Engineering. My interest in security grew from wanting to understand how systems work, what makes them vulnerable and how those vulnerabilities can be prevented.",
+    "During my master’s, I spent time working with network traffic, analysing packets, simulating attacks in controlled environments and exploring how security controls work in practice. What interested me most was how something as simple as a misconfiguration or an unnecessary permission could leave an entire system exposed.",
+    "That naturally drew me towards cloud security. As more organisations move their applications and infrastructure to the cloud, I became particularly interested in identity and access management, secure configurations and protecting cloud environments. I’ve also been exploring AI security, especially how applications can use AI while keeping sensitive information protected.",
+    "My background in Python development, along with my experience in security labs, cloud environments and security assessments, has given me a foundation I’m excited to build on professionally.",
+    "I’m currently looking for entry-level opportunities in cybersecurity, cloud engineering, cloud security and AI security. I’d love to work with a team where I can contribute, learn from experienced professionals and explore these areas further.",
+    "Tools I’ve worked with: AWS, Linux, Python, Terraform, Wireshark, Nessus, Rapid7, Burp Suite and n8n."
   ],
   "quickFacts": [
     {
@@ -114,16 +118,16 @@ export const about = {
       "value": "Westborough, MA"
     },
     {
-      "label": "Work authorization",
-      "value": "F-1 OPT approved; STEM OPT eligible to apply"
+      "label": "Relocation",
+      "value": "Open to relocation across the United States."
     },
     {
       "label": "Interests",
-      "value": "Cybersecurity, cloud security & AI security"
+      "value": "Cybersecurity, cloud engineering, cloud security and AI security"
     },
     {
       "label": "Work preferences",
-      "value": "Open to relocation, on-site, hybrid or remote"
+      "value": "On-site, hybrid or remote"
     }
   ],
   "orbitBadges": [
@@ -418,9 +422,10 @@ export const certifications = [
 
 export const contact = {
   "headline": "Let's Talk",
-  "subheadline": "I’m open to entry-level roles in cybersecurity, cloud security and AI security. If you’re hiring, I’d love to hear what your team is working on. I’m based in Westborough, Massachusetts and open to relocating.",
+  "subheadline": "I’m based in Westborough, Massachusetts and open to relocation across the United States. If you’re hiring for an entry-level role, I’d love to hear about your team.",
   "subjects": [
     "Job Opportunity - Cloud Security",
+    "Job Opportunity - Cloud Engineering",
     "Job Opportunity - Cybersecurity",
     "Job Opportunity - AI Security",
     "Job Opportunity - Infrastructure Operations",

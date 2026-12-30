@@ -1,10 +1,18 @@
 # Hi, I’m Thara Sivanandam
 
-In college, I built a Python assistant called Sophia to open apps, set reminders and manage a to-do list.
+I recently completed my M.S. in Cybersecurity at Drexel University, building on my undergraduate background in Computer Science and Engineering. My interest in security grew from wanting to understand how systems work, what makes them vulnerable and how those vulnerabilities can be prevented.
 
-At Drexel, I built a second assistant to answer cybersecurity questions. One question I’d like to explore next is how to keep an assistant from sharing information a user shouldn’t have access to.
+During my master’s, I spent time working with network traffic, analysing packets, simulating attacks in controlled environments and exploring how security controls work in practice. What interested me most was how something as simple as a misconfiguration or an unnecessary permission could leave an entire system exposed.
 
-I just finished my master’s at Drexel and I’m looking for my first full-time engineering role in **cybersecurity, cloud security or AI security**. I’m based in Westborough, MA and open to relocation.
+That naturally drew me towards cloud security. As more organisations move their applications and infrastructure to the cloud, I became particularly interested in identity and access management, secure configurations and protecting cloud environments. I’ve also been exploring AI security, especially how applications can use AI while keeping sensitive information protected.
+
+My background in Python development, along with my experience in security labs, cloud environments and security assessments, has given me a foundation I’m excited to build on professionally.
+
+I’m currently looking for entry-level opportunities in cybersecurity, cloud engineering, cloud security and AI security. I’d love to work with a team where I can contribute, learn from experienced professionals and explore these areas further.
+
+Tools I’ve worked with: AWS, Linux, Python, Terraform, Wireshark, Nessus, Rapid7, Burp Suite and n8n.
+
+Open to relocation across the United States.
 
 [Portfolio](https://tharasivanandam.github.io/tharasivanandam/) · [Resume (PDF)](https://tharasivanandam.github.io/tharasivanandam/Thara_Sivanandam_Resume.pdf) · [LinkedIn](https://linkedin.com/in/thara-sivanandam)
 
@@ -21,8 +29,6 @@ I just finished my master’s at Drexel and I’m looking for my first full-time
 - B.E. in Computer Science and Engineering, Velammal Institute of Technology · 2024
 - Google Cybersecurity Professional Certificate · 2024
 - Currently preparing for the AWS Certified Cloud Practitioner exam
-
-**Work authorization:** F-1 OPT approved; eligible to apply for STEM OPT. No H-1B sponsorship required during authorized OPT and STEM OPT employment periods.
 
 <details>
 <summary>Portfolio repository setup and deployment</summary>
