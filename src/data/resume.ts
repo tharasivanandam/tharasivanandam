@@ -59,7 +59,7 @@ export const personalInfo = {
     "Cloud Security",
     "AI Security"
   ],
-  "tagline": "I’m a recent Drexel graduate looking for my first full-time engineering role. I’m interested in cybersecurity, cloud security and AI security.",
+  "tagline": "I like digging into a packet capture to find out why a connection failed. I’m looking for my first full-time engineering role.",
   "resumeUrl": withBase('Thara_Sivanandam_Resume.pdf'),
   "profileIllustration": withBase('assets/thara-cloud-security.webp'),
   "stats": [
@@ -102,11 +102,11 @@ export const personalInfo = {
 };
 
 export const about = {
-  "headline": "From network traffic to AI applications",
+  "headline": "What got me interested in AI security",
   "paragraphs": [
-    "I earned my master’s in cybersecurity at Drexel University. In the lab, I used Wireshark to investigate suspicious traffic and practiced managing access to AWS resources.",
-    "I also built a cybersecurity Q&A assistant with n8n and OpenAI. That project sparked my interest in how AI applications handle sensitive data and who can access it.",
-    "During my Python internship, I wrote scripts to process data and files and helped improve existing internal tools."
+    "In college, I built Sophia, a Python assistant that could open apps and keep track of reminders. A few years later at Drexel, I built another assistant, this time to answer cybersecurity questions.",
+    "I used n8n and OpenAI to look up saved answers and group questions by topic. Now I’m curious about how to make sure the assistant respects each person’s access permissions.",
+    "That’s one part of AI security I’d like to explore. I’m also interested in cloud security and the kind of hands-on cybersecurity work I did in my network labs."
   ],
   "quickFacts": [
     {
@@ -207,19 +207,19 @@ export const skills = {
   "evidence": [
     {
       "label": "Cloud threat assessment",
-      "detail": "Developed a risk matrix and recommended hybrid-cloud and network virtualization controls."
+      "detail": "Compared security options for a hybrid cloud migration."
     },
     {
       "label": "Cloud audit",
-      "detail": "Assessed six security controls through document review and proposed a phased remediation roadmap."
+      "detail": "Reviewed six controls and listed the evidence missing for each."
     },
     {
       "label": "AI automation",
-      "detail": "Configured n8n workflows with database-backed Q&A retrieval, AI tags and trust indicators."
+      "detail": "Built a workflow that tags questions and finds saved answers."
     },
     {
       "label": "Network security",
-      "detail": "Simulated ARP poisoning and MITM in a controlled lab, tested defenses and documented findings."
+      "detail": "Tested defenses against ARP poisoning in an isolated network."
     }
   ]
 };
@@ -227,28 +227,27 @@ export const skills = {
 export const experience: ExperienceEntry[] = [
   {
     "date": "Jan 2026 - Sep 2026",
-    "title": "Cloud Security Labs & Graduate Coursework",
+    "title": "Cloud Security Labs",
     "org": "Drexel University",
     "location": "Philadelphia, PA",
-    "badge": "Academic coursework and applied projects",
+    "badge": "Graduate projects",
     "icon": "cloud",
     "bullets": [
-      "Practiced managing user access and permissions in AWS labs and worked with Linux, Nessus and Rapid7.",
-      "Studied shared responsibility, SIEM, cloud logging, incident response, backups, failover and recovery time and recovery point objectives (RTO/RPO).",
-      "Built a cloud migration risk matrix addressing Shadow IT and insecure APIs, and recommended hybrid-cloud and SDN/NFV security controls.",
-      "Evaluated access, encryption and data classification policies using the AWS Well-Architected Framework, HIPAA considerations and PDCA."
+      "Practiced giving users access to AWS resources through IAM policies.",
+      "Compared ways to protect a hybrid cloud during migration, including how to handle insecure APIs and unapproved software.",
+      "Reviewed how teams use cloud logs, backups and failover to investigate incidents and restore services."
     ]
   },
   {
     "date": "May 2025 - Aug 2025",
-    "title": "Network Security & Digital Forensics (Hands-on Lab)",
+    "title": "Network Security & Digital Forensics",
     "org": "Drexel University",
     "location": "Philadelphia, PA",
-    "badge": "Controlled academic laboratory experience",
+    "badge": "Graduate lab",
     "icon": "shield",
     "bullets": [
-      "Analyzed network traffic with Wireshark and Scapy to identify anomalies, packet loss and connection issues.",
-      "Simulated ARP poisoning and man-in-the-middle attacks in controlled labs, tested defenses and documented procedures for other students."
+      "Used Wireshark and Scapy to trace connection problems and spot packet loss.",
+      "Simulated ARP poisoning in an isolated lab, tested defenses and wrote up the steps for classmates."
     ]
   },
   {
@@ -259,52 +258,21 @@ export const experience: ExperienceEntry[] = [
     "badge": "Professional internship",
     "icon": "code",
     "bullets": [
-      "Supported existing Python tools and functions by debugging and optimizing legacy code, using modular logging and error handling to improve maintainability.",
-      "Developed scripts for data processing, file handling and automation of repetitive manual workflows."
+      "Wrote Python scripts to process data and work with files.",
+      "Helped maintain internal tools by debugging and improving existing Python functions."
     ]
   }
 ];
 
 export const projects: Project[] = [
   {
-    "title": "Quantum View Technologies",
-    "subtitle": "Simulated AWS and Azure security audit",
-    "category": "Cloud Security",
-    "status": "Completed",
-    "role": "Technical Assessment Lead (Academic Team)",
-    "dates": "Winter 2026 • Report March 17, 2026",
-    "summary": "A document-based academic assessment of a hypothetical organization’s AWS and Azure cloud security posture and readiness to handle Controlled Unclassified Information (CUI).",
-    "tech": [
-      "ISO/IEC 27001:2022",
-      "NIST SP 800-53A",
-      "AWS & Azure",
-      "Risk Assessment",
-      "Audit Evidence",
-      "GRC"
-    ],
-    "bullets": [
-      "Led the technical assessment section and produced a Security Assessment Report based on document review and workshop scenarios.",
-      "Assessed six ISO/IEC 27001 Annex A controls: cloud services, configuration management, logging, monitoring, network segmentation and business continuity. Three were partially satisfied and three were unsatisfied.",
-      "Documented gaps, evidence requirements and a phased remediation roadmap. The academic assessment did not include live configuration testing or interviews."
-    ],
-    "architecture": [
-      "Define scope",
-      "->",
-      "Examine documents",
-      "->",
-      "Assess six controls",
-      "->",
-      "Prioritize remediation"
-    ]
-  },
-  {
     "title": "AI Cybersecurity Q&A Assistant",
-    "subtitle": "Question retrieval and automated tagging",
+    "subtitle": "Finding answers to security questions",
     "category": "AI & Workflow Automation",
     "status": "Completed",
     "role": "Developer (Academic Project)",
     "dates": "Jul 2026",
-    "summary": "Built a cybersecurity question-and-answer assistant in n8n using OpenAI and automated workflows for collecting, tagging and retrieving sample Q&A entries.",
+    "summary": "I built a chat assistant that looks up saved answers to questions about phishing, passwords and firewalls.",
     "tech": [
       "n8n",
       "OpenAI",
@@ -314,8 +282,8 @@ export const projects: Project[] = [
       "Trust Indicators"
     ],
     "bullets": [
-      "Configured database-backed question retrieval, AI-generated tags and trust indicators for sample cybersecurity entries.",
-      "Tested chatbot responses using cybersecurity questions about firewalls, phishing and passwords, documenting the workflow and results."
+      "Connected an n8n workflow to a table of sample questions and answers.",
+      "Used OpenAI to tag questions by topic and tested the answers the assistant returned."
     ],
     "architecture": [
       "Chat input",
@@ -329,12 +297,12 @@ export const projects: Project[] = [
   },
   {
     "title": "SafePlay",
-    "subtitle": "Child Safety Platform for Digital Gaming & Social Media",
+    "subtitle": "Parental controls for online gaming",
     "category": "Product Development",
     "status": "MVP In Development",
     "role": "Personal Project",
     "dates": "Apr 2025 - Present",
-    "summary": "An in-development child safety and parental monitoring platform aimed at helping children stay safer while gaming online and using social media.",
+    "summary": "I’m building SafePlay to help parents spot potential problems while their children play online games.",
     "tech": [
       "Child Online Safety",
       "Product Design",
@@ -342,8 +310,8 @@ export const projects: Project[] = [
       "MVP Planning"
     ],
     "bullets": [
-      "Started developing the MVP in April 2025 during the master’s program.",
-      "Planned the MVP around age verification, behavior monitoring and parental dashboards. These are planned features rather than claims of a completed deployment."
+      "I started working on SafePlay while studying cybersecurity at Drexel.",
+      "My plans for the prototype include age checks, activity monitoring and a dashboard for parents."
     ],
     "architecture": [
       "Age verification (planned)",
@@ -354,21 +322,51 @@ export const projects: Project[] = [
     ]
   },
   {
+    "title": "Quantum View Technologies",
+    "subtitle": "Simulated cloud audit",
+    "category": "Cloud Security",
+    "status": "Completed",
+    "role": "Technical Assessment Lead (Academic Team)",
+    "dates": "Winter 2026",
+    "summary": "Our team reviewed a fictional company’s AWS and Azure documentation. I led the technical review to see which security controls the company could support with evidence.",
+    "tech": [
+      "ISO/IEC 27001:2022",
+      "NIST SP 800-53A",
+      "AWS & Azure",
+      "Risk Assessment",
+      "Audit Evidence",
+      "GRC"
+    ],
+    "bullets": [
+      "Of six ISO 27001 controls, three were partially met and three were unmet.",
+      "I documented what was missing and recommended which gaps to address first."
+    ],
+    "architecture": [
+      "Define scope",
+      "->",
+      "Examine documents",
+      "->",
+      "Assess six controls",
+      "->",
+      "Prioritize remediation"
+    ]
+  },
+  {
     "title": "Sophia",
-    "subtitle": "Python-Based Virtual Assistant",
+    "subtitle": "A Python desktop assistant",
     "category": "Python Development",
     "status": "Completed",
     "role": "Undergraduate Academic Project",
     "dates": "Undergraduate Year 3",
-    "summary": "A Python virtual assistant developed during the third year of undergraduate study for everyday application control and task automation.",
+    "summary": "I built Sophia in my third year of college to handle small tasks on my computer.",
     "tech": [
       "Python",
       "Task Automation",
       "Application Control"
     ],
     "bullets": [
-      "Developed application control and routine task automation features using Python.",
-      "Implemented reminders, to-do list management and basic symptom input."
+      "Added commands to open applications and set reminders.",
+      "Built a to-do list so users could keep track of tasks."
     ],
     "architecture": [
       "User input",
@@ -420,7 +418,7 @@ export const certifications = [
 
 export const contact = {
   "headline": "Let's Talk",
-  "subheadline": "I’m open to entry-level engineering opportunities in cybersecurity, cloud security and AI security. I’m based in Westborough, Massachusetts and open to relocation, on-site, hybrid or remote work. My F-1 OPT is approved and I’m eligible to apply for STEM OPT.",
+  "subheadline": "I’m open to entry-level roles in cybersecurity, cloud security and AI security. If you’re hiring, I’d love to hear what your team is working on. I’m based in Westborough, Massachusetts and open to relocating.",
   "subjects": [
     "Job Opportunity - Cloud Security",
     "Job Opportunity - Cybersecurity",
@@ -437,5 +435,4 @@ export const contact = {
 
 export const footer = {
   copyright: '\u00a9 2026 Thara Sivanandam. All rights reserved.',
-  builtWith: 'Built with Passion',
 };

@@ -17,7 +17,7 @@ const About = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="about" title="About" eyebrow="Professional background">
+    <SectionWrapper id="about" title="About">
       <div className="grid items-center gap-12 lg:grid-cols-[1.08fr_0.92fr]">
         <motion.div variants={variants}>
           <h3 className="text-2xl font-bold text-navy sm:text-3xl">{about.headline}</h3>

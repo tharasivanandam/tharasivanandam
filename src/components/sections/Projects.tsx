@@ -191,7 +191,7 @@ const Projects = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="projects" title="Projects" eyebrow="Academic and personal projects" background="light">
+    <SectionWrapper id="projects" title="Projects" background="light">
       <motion.div variants={variants} className="grid gap-6 lg:grid-cols-2">
         {projects.map((project) => (
           <ProjectCard key={project.title} project={project} onViewDetails={setSelectedProject} />

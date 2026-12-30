@@ -10,7 +10,7 @@ const Education = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="education" title="Education" eyebrow="Academic foundation">
+    <SectionWrapper id="education" title="Education">
       <motion.div variants={variants} className="grid gap-6 lg:grid-cols-2">
         {education.map((item) => (
           <div key={item.degree} className="min-h-[390px] sm:min-h-[360px] [perspective:1200px]">

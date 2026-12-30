@@ -18,10 +18,10 @@ const Skills = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="skills" title="Skills" eyebrow="Technical toolkit" background="light">
+    <SectionWrapper id="skills" title="Skills" background="light">
       <div className="grid gap-6 lg:grid-cols-[1fr_1.08fr_0.92fr]">
         <motion.div variants={variants} className="rounded bg-white p-6 shadow-card">
-          <h3 className="mb-6 text-lg font-bold text-navy">Areas of Experience</h3>
+          <h3 className="mb-6 text-lg font-bold text-navy">What I’ve practiced</h3>
           <div className="space-y-4">
             {skills.focus.map((item) => (
               <div key={item.label} className="border-l-2 border-teal bg-light p-3">
@@ -53,7 +53,7 @@ const Skills = () => {
           </div>
         </motion.div>
         <motion.div variants={variants} className="rounded bg-white p-6 shadow-card">
-          <h3 className="mb-6 text-lg font-bold text-navy">Applied Competencies</h3>
+          <h3 className="mb-6 text-lg font-bold text-navy">How I’ve used these skills</h3>
           <div className="space-y-4">
             {skills.evidence.map((item) => (
               <div key={item.label} className="rounded border border-border bg-light p-4">

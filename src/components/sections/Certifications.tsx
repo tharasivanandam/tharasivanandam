@@ -9,7 +9,7 @@ const Certifications = () => {
   const variants = reduceMotion ? noMotionVariants : childVariants;
 
   return (
-    <SectionWrapper id="certifications" title="Certifications" eyebrow="Current credentials" background="light">
+    <SectionWrapper id="certifications" title="Certifications" background="light">
       <motion.div variants={variants} className="grid gap-6 lg:grid-cols-2">
         {certifications.map((cert) => {
           const Icon = cert.issuer.includes('Google') ? FaGoogle : cert.issuer.includes('Amazon') ? FaAws : FaCertificate;

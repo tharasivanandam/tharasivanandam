@@ -1,40 +1,33 @@
-# Hi, I'm Thara Sivanandam
+# Hi, I’m Thara Sivanandam
 
-**M.S. Cybersecurity • Drexel University • GPA 3.86/4.0**
+In college, I built a Python assistant called Sophia to open apps, set reminders and manage a to-do list.
 
-I’m looking for my first full-time engineering role in **cybersecurity, cloud security or AI security**. My projects include investigating network traffic, managing AWS access and building a cybersecurity Q&A assistant. I’m based in Westborough, Massachusetts and open to relocation.
+At Drexel, I built a second assistant to answer cybersecurity questions. One question I’d like to explore next is how to keep an assistant from sharing information a user shouldn’t have access to.
 
-[**Portfolio**](https://tharasivanandam.github.io/tharasivanandam/) · [**Resume (PDF)**](https://tharasivanandam.github.io/tharasivanandam/Thara_Sivanandam_Resume.pdf) · [**LinkedIn**](https://linkedin.com/in/thara-sivanandam)
+I just finished my master’s at Drexel and I’m looking for my first full-time engineering role in **cybersecurity, cloud security or AI security**. I’m based in Westborough, MA and open to relocation.
 
-## Selected projects
+[Portfolio](https://tharasivanandam.github.io/tharasivanandam/) · [Resume (PDF)](https://tharasivanandam.github.io/tharasivanandam/Thara_Sivanandam_Resume.pdf) · [LinkedIn](https://linkedin.com/in/thara-sivanandam)
 
-| Project | Highlights |
-| --- | --- |
-| **AI Cybersecurity Q&A Assistant** | Built an assistant with n8n and OpenAI that retrieves stored answers and tags questions by topic. Tested it with questions about phishing, passwords and firewalls. |
-| **Quantum View Technologies – Simulated Cloud Audit** | Led a document review of six ISO 27001 controls across AWS and Azure. Identified gaps and proposed a remediation plan. |
-| **SafePlay** | Child safety platform MVP in development since April 2025, with planned age verification, behavior monitoring and parental dashboards. |
-| **Network Security & Digital Forensics Lab** | Analyzed packets with Wireshark and Scapy, simulated ARP poisoning and MITM in controlled labs, tested defenses and documented procedures. |
+## What I’ve been working on
 
-## Technical interests and skills
+- **Cybersecurity Q&A assistant** — I used n8n and OpenAI to tag questions by topic and retrieve saved answers. I tested it with questions about phishing, passwords and firewalls.
+- **SafePlay** — I’m designing a prototype to help parents spot potential risks in online games. The plan includes age checks and a dashboard for parents.
+- **Network security lab** — I used Wireshark and Scapy to examine traffic during a simulated attack and check whether the defenses worked.
+- **Cloud audit** — I led the technical review of a fictional company’s AWS and Azure documentation. We checked six ISO 27001 controls and I recommended which gaps to address first.
 
-- **Cloud & infrastructure:** AWS, IAM, Linux, networking, cloud security, Terraform
-- **Cybersecurity:** Wireshark, Scapy, Nessus, Rapid7, SIEM, incident response, Burp Suite, Qualys, Autopsy
-- **Risk & compliance:** ISO/IEC 27001, NIST SP 800-53A, risk assessment, HIPAA considerations, data classification, disaster recovery
-- **Programming & automation:** Python, Java, Flask, FastAPI, REST APIs, GitHub, n8n, OpenAI
+## Background
 
-## Education & professional development
-
-- M.S. Cybersecurity, Drexel University (completed September 2026)
-- B.E. Computer Science and Engineering, Velammal Institute of Technology (June 2024)
-- Google Cybersecurity Professional Certificate (completed November 2024)
-- AWS Certified Cloud Practitioner (exam preparation in progress)
+- M.S. in Cybersecurity, Drexel University · 2026 · GPA 3.86/4.0
+- B.E. in Computer Science and Engineering, Velammal Institute of Technology · 2024
+- Google Cybersecurity Professional Certificate · 2024
+- Currently preparing for the AWS Certified Cloud Practitioner exam
 
 **Work authorization:** F-1 OPT approved; eligible to apply for STEM OPT. No H-1B sponsorship required during authorized OPT and STEM OPT employment periods.
 
 <details>
 <summary>Portfolio repository setup and deployment</summary>
 
-This recruiter-facing portfolio uses React 18, Vite, TypeScript, Tailwind CSS v3, Framer Motion, and tsParticles. The contact form opens an email draft unless VITE_WEB3FORMS_ACCESS_KEY is configured at build time.
+This site uses React 18, Vite, TypeScript, Tailwind CSS v3, Framer Motion, and tsParticles. The contact form opens an email draft unless VITE_WEB3FORMS_ACCESS_KEY is configured at build time.
 
 ### Local setup
 

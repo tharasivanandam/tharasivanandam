@@ -88,7 +88,7 @@ const Contact = () => {
   };
 
   return (
-    <SectionWrapper id="contact" title={contact.headline} eyebrow="Recruiter contact">
+    <SectionWrapper id="contact" title={contact.headline}>
       <motion.div variants={variants} className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <motion.div
